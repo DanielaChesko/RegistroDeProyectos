@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+C:\Users\danie\OneDrive\Escritorio\Estudio\2025-2\P2\TP_P2\.metadata\.plugins\org.eclipse.jdt.core
+2455762627.index
+4219778956.index
+1865797976.index
+3896972734.index
+3219160488.index

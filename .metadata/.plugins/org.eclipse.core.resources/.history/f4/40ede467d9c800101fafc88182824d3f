@@ -1,0 +1,13 @@
+package shop.online;
+
+import java.util.Map;
+
+public class SitioWeb {
+	Map<String, Producto> productos;
+	Map<String, Cliente> clientes;
+	
+	public SitioWeb() {
+		this.productos = new HashMap<>();
+		this.clientes = new HashMap<>();
+	}
+}

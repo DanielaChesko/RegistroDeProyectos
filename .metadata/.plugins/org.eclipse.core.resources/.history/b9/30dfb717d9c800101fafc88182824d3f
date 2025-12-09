@@ -1,0 +1,6 @@
+package shop.online;
+
+public class SitioWeb {
+	Map<String, Producto> productos;
+	Map<String, Cliente> clientes;
+}

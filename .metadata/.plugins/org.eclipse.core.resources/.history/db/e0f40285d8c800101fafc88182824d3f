@@ -1,0 +1,39 @@
+package shop.online;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Carrito {
+	Cliente cliente;
+	Map<Producto, Integer> carrito;
+	
+	public Carrito(Cliente cliente) {
+		this.cliente = cliente;
+		
+		this.carrito = new HashMap<>();
+	}
+	
+	void agregarProducto(Producto p, int cantidad) throws Exception {
+		if(!p.hayStock(cantidad)) {
+			throw new Exception("No hay suficiente stock del prodcuto");
+		}
+		
+		carrito.put(p, cantidad);
+		p.restarStock(cantidad);
+	}
+	
+	double calcularTotal() {
+		double cantTotal= 0;
+		
+		for(Map.Entry<Producto, Integer> item : this.carrito.entrySet()) {
+			Producto p = item.getKey();
+			int cantidad = item.getValue();
+			
+			cantTotal += p.precioUnitario * cantidad;
+		}
+	}
+	
+	void vaciar() {
+		
+	}
+}

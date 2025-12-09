@@ -1,0 +1,10 @@
+package shop.online;
+
+public class Carrito {
+	Cliente cliente;
+	Map<Producto, Integer> carrito;
+	
+	public Carrito(Cliente cliente) {
+		
+	}
+}

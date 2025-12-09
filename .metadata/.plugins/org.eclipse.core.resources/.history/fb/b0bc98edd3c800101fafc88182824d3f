@@ -1,0 +1,14 @@
+package shop.online;
+
+import java.util.Map;
+
+public class Carrito {
+	Cliente cliente;
+	Map<Producto, Integer> carrito;
+	
+	public Carrito(Cliente cliente) {
+		this.cliente = cliente;
+		
+		this.carrito = new HashMap<>();
+	}
+}

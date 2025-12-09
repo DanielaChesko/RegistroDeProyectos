@@ -1,0 +1,5 @@
+# Archivos del IDE
+.metadata
+bin/
+.classpath
+.project
