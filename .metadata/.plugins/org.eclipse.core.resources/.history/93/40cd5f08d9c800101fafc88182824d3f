@@ -1,5 +1,0 @@
-package shop.online;
-
-public class SitioWeb {
-	Map<String, Producto> productos;
-}

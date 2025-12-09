@@ -1,8 +1,0 @@
-package shop.online;
-
-public class Cliente {
-	String DNI;
-	String nombre;
-	Categoria categoria;
-	Carrito carrito;
-}
